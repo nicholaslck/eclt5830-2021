@@ -31,9 +31,11 @@ Now let's do it step-by-step to create your first NodeJS hello world program on 
 2. Click `open` in the welcoming screen in Visual Studio Code to open the File Finder dialog
 3. Select the `eclt5380_lab_0` folder, click `Open`
 4. Now you have opened a folder and this folder will be your *workspace*. All of your files/folders created inside vscode will stay inside this folder. You should see something like this
+   
    ![vscode open folder](./img/vscode_open_folder.png)
 
 5. The folder is empty. Let's create a new javascript file named `helloworld.js`
+   
    ![vscode new file](./img/vscode_new_file.png)
    
    ![vscode name new file](./img/vscode_name_new_file.png)
@@ -44,12 +46,15 @@ Now let's do it step-by-step to create your first NodeJS hello world program on 
    console.log(message);
    ```
    It should look like this
+   
    ![vscode hello world](./img/vscode_helloworld.png)
 
 7. The code is ready, we should run it while it's still hot! Open the terminal by `` Control + ` `` or open it from the menu
+  
   ![vscode open terminal](./img/vscode_open_terminal.png)
 
 8. You should see a terminal panel at the bottom. It is the same as your system command line terminal. If your are using Mac then it is `Terminal`, if you are using Windows then it is `cmd`
+   
    ![vscode terminal](./img/vscode_terminal.png)
 
 9. Type the following command to run the `helloworld.js` on NodeJS engine
@@ -57,6 +62,7 @@ Now let's do it step-by-step to create your first NodeJS hello world program on 
     node helloworld.js
     ```
 10. Now you should see the message is printed on the console. Hurray! You have built you first hello world program on NodeJS!
+  
   ![vscode console print](./img/vscode_console_print.png)
 
 ## What have we done?
@@ -97,6 +103,7 @@ Lets create a simple client-server program, which client can say "hello" to serv
    The code above establish a connection to server, which are listening on `localhost:3000`
 
 4. Lets run both files and see what will happen. You may split the terminal panel into 2 by clicking the `split` button
+   
    ![vscode terminal split](./img/vscode_split_button.png)
 
    ![vscode run server client](./img/nodejs_client_server.png)
@@ -121,6 +128,7 @@ Lets create a simple client-server program, which client can say "hello" to serv
    Once the connection is established, client simply send the message to server.
 
 8. Now try to run both program again, first start the `server.js`, then start the `client.js`. You should see the following output.
+   
    ![nodejs greeting](./img/nodejs_greeting.png)
 
 9. You made it! Your client are able to greeting with your server!
@@ -132,6 +140,7 @@ Lets create a simple client-server program, which client can say "hello" to serv
 - We made the client send a "hello" message immediately after connection.
    
 ## Complete Sample
+
 ![complete sample](./img/complete_sample.png)
 
 ---
