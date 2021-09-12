@@ -50,8 +50,8 @@ Now let's do it step-by-step to create your first NodeJS hello world program on 
    ![vscode hello world](./img/vscode_helloworld.png)
 
 7. The code is ready, we should run it while it's still hot! Open the terminal by `` Control + ` `` or open it from the menu
-  
-  ![vscode open terminal](./img/vscode_open_terminal.png)
+   
+   ![vscode open terminal](./img/vscode_open_terminal.png)
 
 8. You should see a terminal panel at the bottom. It is the same as your system command line terminal. If your are using Mac then it is `Terminal`, if you are using Windows then it is `cmd`
    
@@ -62,8 +62,8 @@ Now let's do it step-by-step to create your first NodeJS hello world program on 
     node helloworld.js
     ```
 10. Now you should see the message is printed on the console. Hurray! You have built you first hello world program on NodeJS!
-  
-  ![vscode console print](./img/vscode_console_print.png)
+    
+    ![vscode console print](./img/vscode_console_print.png)
 
 ## What have we done?
 - We created the workspace for our coding
