@@ -132,7 +132,7 @@ Lets create a simple client-server program, which client can say "hello" to serv
    
    ![nodejs greeting](./img/nodejs_greeting.png)
 
-9. You made it! Your client are able to greeting with your server!
+9. You made it! Your client is able to greeting with your server!
 
 ## What have we done?
 - We first created a server that listen on `localhost:3000`
