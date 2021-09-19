@@ -116,7 +116,8 @@ Lets create a simple client-server program, which client can say "hello" to serv
    ```javascript
     socket.setEncoding('utf8');
     socket.on('data', function(data) {
-      console.log(data)
+      console.log(data);
+      socket.end();
     })
    ```
    The code above first set the encoding to `utf8`. Since the incoming data are encoded usually, so we need to decode them in order to understand them. When there are incoming data arrived to the server, a `data` event is emitted. `socket.on('data')` is an event listener listening on `data` event. We put an handler inside so that the server will print out the incoming data.
