@@ -14,9 +14,9 @@ const server = net.createServer(function (socket) {
   socket.on("data", function (data) {
     console.log(data);
     if (data === "hello") {
-      socket.write("world");
+      socket.write("world"); // a)
     }
-    else if (data === 'like') {
+    else if (data === 'like') { //c)
       totalLikes += 1;
       socket.write(likeResponse(totalLikes))
     }
@@ -24,7 +24,7 @@ const server = net.createServer(function (socket) {
       totalLikes = Math.max(0, totalLikes - 1);
       socket.write(likeResponse(totalLikes))
     }
-    else if (data.length > 0 && data.split(' ')) {
+    else if (data.length > 0 && data.split(' ')) { // b)
       const list = data.split(' ');
       const sum = list.reduce((pre, cur) => pre + parseInt(cur), 0)
       socket.write(sum + '');

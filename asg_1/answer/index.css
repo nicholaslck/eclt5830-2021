@@ -27,7 +27,7 @@
 }
 
 /* Answers d */
-.grid-item:nth-child(2n) {
+.grid-item:nth-child(2n+1) {
   background-color: #992200;
 }
 .grid-item:nth-child(3n) {

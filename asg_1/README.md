@@ -2,8 +2,16 @@
 
 ## Assignment Policy
 
+1. You are encouraged to discuss with peers, **BUT
+NOT** copying or sharing any source code
+2. You are welcome to reuse any source code from our lab section.
+3. Please submit all source code under a single compressed file, named as `asg1_{Your SID}.zip`
+
 
 # Problem 1
+
+> Please put all your source code about this problem under a folder named `problem_1`
+
 In this problem, we are going to solves some scenarios by modifying the our `client.js` and `server.js` builded from the lab section. 
 
 Make sure on both side, they **always** print their corresponding received message on the console. Please name you file as `client.js` and `server.js`. You should only submit one `client.js` and one `server.js`. No third-party package is allowed but you can write and import your own package if you needed.
@@ -102,10 +110,28 @@ unlike
 ---
 
 # Problem 2
+
+> Please put all your source code about this problem under a folder named `problem_2`
+
 Given a provided HTML file and CSS file, modify them to fullfil the following requirements.
 
-## a.)
-Import the CSS file into HTML using relative path.
+## a.) 5%
+Import the file `index.css` into HTML using relative path.
+You should see this layout if you open `index.html` in browser.
 
-## b.)
-<!-- TODO:  -->
+![](./img/Screenshot%202021-09-29%20at%2011.14.45%20PM.png)
+
+## b.) 10%
+Modify `index.css` such that the grids are in background color `#2399ff`.
+
+## c.) 10%
+Modify `index.css` such that when the mouse is hovering above each grid, the grid will enlarge in `scale 1.1`.
+
+## d.) 25%
+
+Modify `index.css` such that,
+
+- For every grid which their number is odd number, change their background color to `#992200`.
+- For every grid which their number is a multiple of 3, change their background color to `#19924a`.
+- If a grid met both condition mentioned above, change their background color to `#19924a`.
+
