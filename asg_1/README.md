@@ -14,7 +14,7 @@ NOT** copying or sharing any source code
 
 In this problem, we are going to solves some scenarios by modifying the our `client.js` and `server.js` builded from the lab section. 
 
-Make sure on both side, they **always** print their corresponding received message on the console. Please name you file as `client.js` and `server.js`. You should only submit one `client.js` and one `server.js`. No third-party package is allowed but you can write and import your own package if you needed.
+Make sure on both side, they **always** print their corresponding received message on the console. When client send value "close", the server should always end the connection. Please name you file as `client.js` and `server.js`. You should only submit one `client.js` and one `server.js`. No third-party package is allowed but you can write and import your own package if you needed.
 
 ## a.) 15%
 In our lab section, we learned to build a client-server communication. In stead of "hard-code" the "hello" message inside the code, our `client.js` must learn to take argument inputs. Now let's modify it such that 
@@ -27,7 +27,8 @@ Example:
  
 client:
 ```bash
-> node client.js hello
+> node client.js
+hello
 world
 ```
 
@@ -52,7 +53,8 @@ Example:
 
 client:
 ```bash
-> node client_b.js 1 2 3 4 5
+> node client_b.js 
+1 2 3 4 5
 15
 ```
 
@@ -87,13 +89,14 @@ Example:
 
 client:
 ```bash
-> node client_c.js like
+> node client_c.js 
+like
 {"total_likes":1}
-> node client_c.js like
+like
 {"total_likes":2}
-> node client_c.js unlike
+unlike
 {"total_likes":1}
-> node client_c.js unlike
+unlike
 {"total_likes":0}
 ```
 

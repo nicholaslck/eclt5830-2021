@@ -29,7 +29,6 @@ const server = net.createServer(function (socket) {
       const sum = list.reduce((pre, cur) => pre + parseInt(cur), 0)
       socket.write(sum + '');
     }
-    socket.end();
   });
 });
 
