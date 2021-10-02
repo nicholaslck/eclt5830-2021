@@ -1,0 +1,19 @@
+.grid-container {
+  margin: 10px auto;
+  display: grid;
+  grid-template-columns: 40% 40%;
+  column-gap: 5px;
+  row-gap: 8px;
+  justify-content: center;
+}
+
+.grid-item {
+  display: flex;
+  text-align: center;
+  border: 2px solid black;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Type you code below this line */

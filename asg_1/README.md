@@ -104,7 +104,7 @@ Modify `server.js` such that
 - Initially `total_likes` is 0
 - `total_likes` must always greater or equal to 0
 
-> You may assume the input will either be "like" or "unlike" at a moment of time
+> You may assume the input will either be "like" or "unlike" only at a moment of time
 
 Example:
 
@@ -137,7 +137,7 @@ unlike
 
 > Please put all your source code about this problem under a folder named `problem_2`
 
-Given a provided HTML file and CSS file, modify them to fullfil the following requirements.
+Download the zip file `asg1p2_base.zip` from Blackboard, extract them.You should see a HTML file and a CSS file, modify them to fullfil the following requirements.
 
 ## a.) 5%
 Import the file `index.css` into HTML using relative path.
