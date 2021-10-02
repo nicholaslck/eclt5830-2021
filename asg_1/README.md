@@ -2,11 +2,32 @@
 
 ## Assignment Policy
 
-1. You are encouraged to discuss with peers, **BUT
-NOT** copying or sharing any source code
-2. You are welcome to reuse any source code from our lab section.
-3. Please submit all source code under a single compressed file, named as `asg1_{Your SID}.zip`
-
+1. You are welcome to reuse any source code from our lab section.
+2. You are encouraged to discuss with peers, **BUT NOT** copying or sharing any source code
+3. Plagiarism is heavily penalized. Do not attempt sharing code other than those given in labs. Please read this article carefully: http://www.cuhk.edu.hk/policy/academichonesty
+4. You **MUST** include the following declaration on **EVERY** source file. Remember to update your information. No marks will be given if you do not.
+```javascript
+/**
+ * ECLT5830 Network and Web Programming
+ *
+ * I declare that the assignment here submitted is original
+ * except for source material explicitly acknowledged,
+ * and that the same or closely related material has not been
+ * previously submitted for another course.
+ * I also acknowledge that I am aware of University policy and
+ * regulations on honesty in academic work, and of the disciplinary
+ * guidelines and procedures applicable to breaches of such
+ * policy and regulations, as contained in the website.
+ *
+ * University Guideline on Academic Honesty:
+ *   http://www.cuhk.edu.hk/policy/academichonesty/
+ *
+ * Student Name : xxx <fill in yourself>
+ * Student ID   : xxx <fill in yourself>
+ * Date         : yyyy/MM/dd <fill in yourself>
+ */
+```
+5. Please put all source code under a single compressed file, named as `asg1_{Your SID}.zip` and submit it on the course site on Blackboard.
 
 # Problem 1
 
@@ -14,7 +35,7 @@ NOT** copying or sharing any source code
 
 In this problem, we are going to solves some scenarios by modifying the our `client.js` and `server.js` builded from the lab section. 
 
-Make sure on both side, they **always** print their corresponding received message on the console. When client send value "close", the server should always end the connection. Please name you file as `client.js` and `server.js`. You should only submit one `client.js` and one `server.js`. No third-party package is allowed but you can write and import your own package if you needed.
+Make sure on both side, they **always** print their corresponding received message on the console. When client send value "close", the server should always end the connection. Please name you file as `client.js` and `server.js`. You should only submit one `client.js` and one `server.js`. **No third-party package** is allowed but you can write and import your own package if you needed.
 
 ## a.) 15%
 In our lab section, we learned to build a client-server communication. In stead of "hard-code" the "hello" message inside the code, our `client.js` must learn to take argument inputs. Now let's modify it such that 
