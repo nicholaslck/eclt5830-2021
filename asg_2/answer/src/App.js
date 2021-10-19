@@ -1,21 +1,10 @@
 import "./App.css";
-import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Post from "./pages/Post";
+import Home from "./components/Home";
 
 function App() {
   return (
     <div className="App">
-      <Router>
-        <Switch>
-          <Route exact path="/">
-            <Home />
-          </Route>
-          <Route path="/posts/:postId">
-            <Post />
-          </Route>
-        </Switch>
-      </Router>
+      <Home />
     </div>
   );
 }
