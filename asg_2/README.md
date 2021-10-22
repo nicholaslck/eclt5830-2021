@@ -92,5 +92,11 @@ Example:
 # Reminders
 1. Make sure your website can be launch by command `npm start` and accessible by `http://localhost:3000`
 2. You may install and use third-party libraries if you wish.
-
+3. Before zipping your whole project for submission, make sure:
+   1. `package.json` included
+   2. `package-lock.json` included
+   3. `README.md` with declaration included
+   4. `src/` included
+   5. `public/` included
+   6. `node_module/` **NOT** included
 
