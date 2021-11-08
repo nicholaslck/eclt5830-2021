@@ -9,7 +9,6 @@ const likeResponse = (data) => {
 }
 
 const server = net.createServer(function (socket) {
-  // TODO: (a) code here to receive client data
   socket.setEncoding("utf8");
   socket.on("data", function (data) {
     console.log(data);
