@@ -6,9 +6,6 @@ const readline = require("readline").createInterface({
 
 const client = new net.Socket();
 
-const argv = process.argv || [];
-const inputs = argv.slice(2).join(" ");
-
 client.setEncoding("utf8");
 client.on("data", (data) => {
   console.log(data);
