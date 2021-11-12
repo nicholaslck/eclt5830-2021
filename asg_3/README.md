@@ -5,7 +5,7 @@
 1. You are welcome to reuse any source code from our lab section.
 2. You are encouraged to discuss with peers, **BUT NOT** copying or sharing any source code
 3. Plagiarism is heavily penalized. Do not attempt sharing code other than those given in labs. Please read this article carefully: http://www.cuhk.edu.hk/policy/academichonesty
-4. You **MUST** include the following declaration on all source file. Remember to update your information. No marks will be given if you do not.
+4. You **MUST** include the following declaration on all source files. Remember to update your information. No marks will be given if you do not.
 ```javascript
 /**
  * ECLT5830 Network and Web Programming
@@ -33,9 +33,13 @@
 
 # Prerequisite
 1. NodeJS with version 14.x.x
-2. Download a zip file `asg3_base.zip` from Blackboard, this will be your skeleton code to start on.
-3. Create a database cluster on MongoDB Atlas ( Free tier )
-4. Create a database user with readwrite access but not admin access
+2. Create a database cluster on MongoDB Atlas ( Free tier )
+3. Create a database user with readwrite access but not admin access
+4. Download a zip file `asg3_base.zip` from Blackboard, this will be your skeleton code to start on.
+5. Run the following command to install `express` and `mongodb`
+```sh 
+npm install
+```
 
 # Abstract
 API is one of the most important concepts in web development. It defines how services communicate with each other. In this assignment, we are going to build a simple API server, which serves contents from MongoDB, using express.js
@@ -44,7 +48,7 @@ API is one of the most important concepts in web development. It defines how ser
 
 ## a.) 10%
 
-Create A database on Atlas, named `my_asg3_db`. Inside this database, there should have a collection named `posts`
+Create a database on Atlas, named `my_asg3_db`. Inside this database, there should be a collection named `posts`
 
 ## b.) 10%
 Create a user name with your student id with "s" as prefix and password `1qaz2wsx`. 
