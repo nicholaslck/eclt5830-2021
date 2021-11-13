@@ -85,9 +85,19 @@ GET http://server_address/posts?key=value
 When the server receives this request, it should look for documents matched the corresponding filter params in database collection `posts`. Then returns the array of objects in json. Close your database connection at the end.
 
 E.g. 
-GET http://server_address/posts?title=Do%20you%20like%20drawing%3F <-- should return documents with title equal to "Do you like drawing?"
+> GET http://server_address/posts?title=Do%20you%20like%20drawing%3F 
 
-The `key` and the `value` can be any input. If no document matched in the database, return an empty array to the client. Make sure only return documents if the value is exactly matched.
+Should return documents with title equal to "Do you like drawing?"
+
+The `key` and the `value` can be any input. There could be more than one key in the parameters. 
+
+E.g.
+> GET http://server_address/posts?title=abc&description=efg
+
+Return documents which match all key/values filters.
+
+
+If no document matched in the database, return an empty array to the client. Make sure only return documents if the value is exactly matched.
 
 ## c.) 24%
 GET http://server_address/posts/post_id
