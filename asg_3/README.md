@@ -28,6 +28,7 @@
  */
 ```
 5. Please put all source code under a single compressed file, named as `asg3_{Your SID}.zip` and submit it on the course site on Blackboard.
+6. No Extra third-party library, excepted for those provided, is allowed to use in this assignment.
 
 ----
 
