@@ -47,7 +47,6 @@ API is one of the most important concepts in web development. It defines how ser
 # Problem 1 
 
 ## a.) 10%
-
 Create a database on Atlas, named `my_asg3_db`. Inside this database, there should be a collection named `posts`
 
 ## b.) 10%
