@@ -35,6 +35,8 @@
 # Prerequisite
 1. NodeJS with version 14.x.x
 2. Netlify personal account
+3. Netlify CLI
+4. Download `asg4_base.zip` from blackboard (optional)
 
 # Abstract
 We are going to build a personal portfolio website, which consists of at least 3 pages: Home Page, Post Page, Message Board. Home Page is mainly for displaying all posts; Post Page is to display a detailed version of a post. Message Board allow users to leave messages and view others messages. The site will be hosted on Netlify and open to the public.
@@ -73,7 +75,7 @@ When user click on a post, the website should navigates user to the Post Page wi
 The url format for Post page should be like this `https://{your_doman}/posts/{your_post_id}`. You can decide your own post id, e.g. a random hash or the post title itself, as long as it is unique.
 
 ## c.) 10%
-Home page should contains
+Post page should contains
     
 1. A back button redirect user to Home page
 2. Title of the post in `<h1>`
@@ -85,7 +87,7 @@ Home page should contains
 ## Message board
 
 ## a.) 5%
-The url format for Post page should be like this `https://{your_doman}/message-board`. 
+The url format for Message Board Page should be like this `https://{your_doman}/message-board`. 
 
 ## b.) 20%
 The page should contains a form for user to leave messages, the form should include at least:
@@ -103,6 +105,8 @@ Each messages should include the
 1. user's email
 2. user's messages
 3. submission time in format "`YYYY/MM/DD HH:mm:ss`"
+
+The messages should be persistent, which means if the user reload the web page, the messages should be the same and none of them will be disappeared.
 
 ---
 
