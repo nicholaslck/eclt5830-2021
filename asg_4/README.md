@@ -110,7 +110,7 @@ The messages should be persistent, which means if the user reload the web page, 
 
 ---
 
-At the end, include a text file name `domain.txt`. State your domain created on Netlify. Make sure your app is deploy in Production mode, not development mode.
+At the end, include a text file name `domain.txt`. State your domain created on Netlify. Make sure your app is deployed in Production mode, not in development mode.
 
 Zip your project in a compressed submission file `asg4_{Your SID}.zip`.
 
