@@ -109,9 +109,9 @@ Each messages should include the
 
 1. user's email
 2. user's messages
-3. submission time in format "`YYYY/MM/DD HH:mm:ss`"
+3. submission time in ISO format e.g. "2015-03-25T12:00:00Z"
 
-The messages should be persistent, which means if the user reload the web page, the messages should be the same and none of them will be disappeared.
+The messages should be persistent, which means if the user reload the web page, the messages should be the same and none of them will be disappeared. New message should be append to the bottom of the list.
 
 As we covered in Lab 4, you can use Netlify functions and MongoDB on this Problem 3.
 
