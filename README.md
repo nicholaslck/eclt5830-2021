@@ -5,6 +5,7 @@
 - [Lab 2](./lab_2/) - React Tic Tac Toe
 - [Lab 3](./lab_3/) - React Todo List
 - [Lab 4](./lab_4/) - MongoDB
+- [Lab 5](./lab_5/) - Netlify functions
   
 ---
 
