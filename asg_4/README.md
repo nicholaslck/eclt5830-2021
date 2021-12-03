@@ -85,7 +85,7 @@ Post page should contains
 2. Title of the post in `<h1>`
 3. Detail content (not the description) of the post in `<p>`
 
-You are free to design how to store those post data. You may use or not use a database for this Problem 2. Also you can refer to the data format from assignment 2 or assignment 3. 
+You are free to design how to store those post data. You may use or not use a database for this Problem 1 and 2. Also you can refer to the data format from assignment 2 or assignment 3. 
 
 # Problem 3
 
