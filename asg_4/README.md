@@ -113,7 +113,7 @@ Each messages should include the
 
 The messages should be persistent, which means if the user reload the web page, the messages should be the same and none of them will be disappeared. New message should be append to the bottom of the list.
 
-As we covered in Lab 4, you can use Netlify functions and MongoDB on this Problem 3.
+As we covered in Lab 5, you can use Netlify functions and MongoDB on this Problem 3.
 
 ---
 
