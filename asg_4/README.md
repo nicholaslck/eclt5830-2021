@@ -38,8 +38,11 @@
 3. Netlify CLI
 4. Download `asg4_base.zip` from blackboard (optional)
 
+`asg4_base.zip` is a demo project that shows you on how your React app can communicate to Netlify functions. Extract the project and run `netlify dev` inside. You should able to start the project.
+You can start your work based on this project.
+
 # Abstract
-We are going to build a personal portfolio website, which consists of at least 3 pages: Home Page, Post Page, Message Board. Home Page is mainly for displaying all posts; Post Page is to display a detailed version of a post. Message Board allow users to leave messages and view others messages. The site will be hosted on Netlify and open to the public.
+We are going to build a personal portfolio website, which consists of at least 3 pages: Home Page, Message Board, Post Page. Home Page is mainly for displaying all posts; Message Board allow users to leave messages and view others messages; Post Page is to display a detailed version of a post.  The site will be hosted on Netlify and open to the public.
 
 # Problem 0
 
@@ -63,6 +66,7 @@ Home page should contains
 1. Banner image with screen fullwidth (100vw)
 2. Banner title above the banner image
 3. List of posts (at least 5 posts)
+   - Each post should have a title, description
 
 ## c.) 5%
 When user click on a post, the website should navigates user to the Post Page with the corresponding post content.
@@ -79,8 +83,9 @@ Post page should contains
     
 1. A back button redirect user to Home page
 2. Title of the post in `<h1>`
-3. Detail content of the post in `<p>`
+3. Detail content (not the description) of the post in `<p>`
 
+You are free to design how to store those post data. You may use or not use a database for this Problem 2. Also you can refer to the data format from assignment 2 or assignment 3. 
 
 # Problem 3
 
@@ -107,6 +112,8 @@ Each messages should include the
 3. submission time in format "`YYYY/MM/DD HH:mm:ss`"
 
 The messages should be persistent, which means if the user reload the web page, the messages should be the same and none of them will be disappeared.
+
+As we covered in Lab 4, you can use Netlify functions and MongoDB on this Problem 3.
 
 ---
 

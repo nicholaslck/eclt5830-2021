@@ -14,7 +14,9 @@
    http://www.cuhk.edu.hk/policy/academichonesty/
 
  Student Name : xxx <fill in yourself>
+
  Student ID   : xxx <fill in yourself>
+ 
  Date         : yyyy/MM/dd <fill in yourself>
 
 ---
