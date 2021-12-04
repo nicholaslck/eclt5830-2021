@@ -1,23 +1,32 @@
-import logo from './logo.svg';
+import {useState} from 'react';
 import './App.css';
 
 function App() {
+
+  const [response, setResponse] = useState({message: "222 Result from Netlify function here"})
+
+  const message = response.message
+
+  const onButtonClick = () => {
+    fetch("/.netlify/functions/demo")
+    .then(response => {
+      console.log(response);
+      return response.json()
+    })
+    .then(json => {
+      console.log(json);
+      setResponse(json);
+    })
+  }
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <div>
+        <button onClick={onButtonClick}>Click Me</button>
+      </div>
+      <div>
+        {message}
+      </div>
     </div>
   );
 }

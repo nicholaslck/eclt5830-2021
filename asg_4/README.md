@@ -37,6 +37,7 @@
 2. Netlify personal account
 3. Netlify CLI
 4. Download `asg4_base.zip` from blackboard (optional)
+5. Create a Netlify project, with name in format `{your_sid}_eclt5830_asg4`
 
 `asg4_base.zip` is a demo project that shows you on how your React app can communicate to Netlify functions. Extract the project and run `netlify dev` inside. You should able to start the project.
 You can start your work based on this project.
@@ -117,7 +118,8 @@ As we covered in Lab 5, you can use Netlify functions and MongoDB on this Proble
 
 ---
 
-At the end, include a text file name `domain.txt`. State your domain created on Netlify. Make sure your app is deployed in Production mode, not in development mode.
+At the end, include a text file name `domain.txt`. 
+State your domain created on Netlify. Make sure your app is deployed in Production mode, not in development mode.
 
 Zip your project in a compressed submission file `asg4_{Your SID}.zip`.
 
